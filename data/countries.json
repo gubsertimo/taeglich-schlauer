@@ -1,1374 +1,2354 @@
 [
  {
   "code": "af",
+  "num": "004",
   "name": "Afghanistan",
   "capital": "Kabul",
   "continent": "Asien",
-  "pop": 41454761
+  "pop": 41454761,
+  "coord": [
+   33,
+   66
+  ]
  },
  {
   "code": "eg",
+  "num": "818",
   "name": "Ägypten",
   "capital": "Kairo",
   "continent": "Afrika",
-  "pop": 114535772
+  "pop": 114535772,
+  "coord": [
+   27,
+   29
+  ]
  },
  {
   "code": "al",
+  "num": "008",
   "name": "Albanien",
   "capital": "Tirana",
   "continent": "Europa",
-  "pop": 2811655
+  "pop": 2811655,
+  "coord": [
+   41,
+   20
+  ]
  },
  {
   "code": "dz",
+  "num": "012",
   "name": "Algerien",
   "capital": "Algier",
   "continent": "Afrika",
-  "pop": 46164219
+  "pop": 46164219,
+  "coord": [
+   28,
+   1
+  ]
  },
  {
   "code": "ad",
+  "num": "020",
   "name": "Andorra",
   "capital": "Andorra la Vella",
   "continent": "Europa",
-  "pop": 89752
+  "pop": 89752,
+  "coord": [
+   42.54,
+   1.6
+  ]
  },
  {
   "code": "ao",
+  "num": "024",
   "name": "Angola",
   "capital": "Luanda",
   "continent": "Afrika",
-  "pop": 36749906
+  "pop": 36749906,
+  "coord": [
+   -12.35,
+   17.35
+  ]
  },
  {
   "code": "ag",
+  "num": "028",
   "name": "Antigua und Barbuda",
   "capital": "St. John’s",
   "continent": "Nordamerika",
-  "pop": 101489
+  "pop": 101489,
+  "coord": [
+   17.12,
+   -61.85
+  ]
  },
  {
   "code": "gq",
+  "num": "226",
   "name": "Äquatorialguinea",
   "capital": "Ciudad de la Paz",
   "continent": "Afrika",
-  "pop": 1847549
+  "pop": 1847549,
+  "coord": [
+   1.5,
+   10
+  ]
  },
  {
   "code": "ar",
+  "num": "032",
   "name": "Argentinien",
   "capital": "Buenos Aires",
   "continent": "Südamerika",
-  "pop": 47327407
+  "pop": 47327407,
+  "coord": [
+   -34,
+   -64
+  ]
  },
  {
   "code": "am",
+  "num": "051",
   "name": "Armenien",
   "capital": "Jerewan",
   "continent": null,
-  "pop": 2930450
+  "pop": 2930450,
+  "coord": [
+   40.38,
+   44.95
+  ]
  },
  {
   "code": "az",
+  "num": "031",
   "name": "Aserbaidschan",
   "capital": "Baku",
   "continent": null,
-  "pop": 10180770
+  "pop": 10180770,
+  "coord": [
+   40.3,
+   47.7
+  ]
  },
  {
   "code": "et",
+  "num": "231",
   "name": "Äthiopien",
   "capital": "Addis Abeba",
   "continent": "Afrika",
-  "pop": 128691692
+  "pop": 128691692,
+  "coord": [
+   9,
+   40
+  ]
  },
  {
   "code": "au",
+  "num": "036",
   "name": "Australien",
   "capital": "Canberra",
   "continent": "Ozeanien",
-  "pop": 27614411
+  "pop": 27614411,
+  "coord": [
+   -25,
+   133
+  ]
  },
  {
   "code": "bs",
+  "num": "044",
   "name": "Bahamas",
   "capital": "Nassau",
   "continent": "Nordamerika",
-  "pop": 399440
+  "pop": 399440,
+  "coord": [
+   25,
+   -77.4
+  ]
  },
  {
   "code": "bh",
+  "num": "048",
   "name": "Bahrain",
   "capital": "Manama",
   "continent": "Asien",
-  "pop": 1569666
+  "pop": 1569666,
+  "coord": [
+   26.07,
+   50.55
+  ]
  },
  {
   "code": "bd",
+  "num": "050",
   "name": "Bangladesch",
   "capital": "Dhaka",
   "continent": "Asien",
-  "pop": 171466990
+  "pop": 171466990,
+  "coord": [
+   24.02,
+   89.87
+  ]
  },
  {
   "code": "bb",
+  "num": "052",
   "name": "Barbados",
   "capital": "Bridgetown",
   "continent": "Nordamerika",
-  "pop": 303431
+  "pop": 303431,
+  "coord": [
+   13.17,
+   -59.55
+  ]
  },
  {
   "code": "by",
+  "num": "112",
   "name": "Belarus",
   "capital": "Minsk",
   "continent": "Europa",
-  "pop": 9056080
+  "pop": 9056080,
+  "coord": [
+   53.53,
+   28.05
+  ]
  },
  {
   "code": "be",
+  "num": "056",
   "name": "Belgien",
   "capital": "Brüssel",
   "continent": "Europa",
-  "pop": 11825551
+  "pop": 11825551,
+  "coord": [
+   50.64,
+   4.67
+  ]
  },
  {
   "code": "bz",
+  "num": "084",
   "name": "Belize",
   "capital": "Belmopan",
   "continent": "Nordamerika",
-  "pop": 411106
+  "pop": 411106,
+  "coord": [
+   17.07,
+   -88.7
+  ]
  },
  {
   "code": "bj",
+  "num": "204",
   "name": "Benin",
   "capital": "Porto-Novo",
   "continent": "Afrika",
-  "pop": 14111034
+  "pop": 14111034,
+  "coord": [
+   8.83,
+   2.18
+  ]
  },
  {
   "code": "bt",
+  "num": "064",
   "name": "Bhutan",
   "capital": "Thimphu",
   "continent": "Asien",
-  "pop": 787424
+  "pop": 787424,
+  "coord": [
+   27.45,
+   90.5
+  ]
  },
  {
   "code": "bo",
+  "num": "068",
   "name": "Bolivien",
   "capital": "Sucre",
   "continent": "Südamerika",
-  "pop": 12244159
+  "pop": 12244159,
+  "coord": [
+   -17.06,
+   -64.99
+  ]
  },
  {
   "code": "ba",
+  "num": "070",
   "name": "Bosnien und Herzegowina",
   "capital": "Sarajevo",
   "continent": "Europa",
-  "pop": 3816459
+  "pop": 3816459,
+  "coord": [
+   44,
+   18
+  ]
  },
  {
   "code": "bw",
+  "num": "072",
   "name": "Botswana",
   "capital": "Gaborone",
   "continent": "Afrika",
-  "pop": 2480244
+  "pop": 2480244,
+  "coord": [
+   -22.2,
+   23.7
+  ]
  },
  {
   "code": "br",
+  "num": "076",
   "name": "Brasilien",
   "capital": "Brasília",
   "continent": "Südamerika",
-  "pop": 214211951
+  "pop": 214211951,
+  "coord": [
+   -14,
+   -53
+  ]
  },
  {
   "code": "bn",
+  "num": "096",
   "name": "Brunei",
   "capital": "Bandar Seri Begawan",
   "continent": "Asien",
-  "pop": 458949
+  "pop": 458949,
+  "coord": [
+   4.4,
+   114.57
+  ]
  },
  {
   "code": "bg",
+  "num": "100",
   "name": "Bulgarien",
   "capital": "Sofia",
   "continent": "Europa",
-  "pop": 6423207
+  "pop": 6423207,
+  "coord": [
+   42.75,
+   25.5
+  ]
  },
  {
   "code": "bf",
+  "num": "854",
   "name": "Burkina Faso",
   "capital": "Ouagadougou",
   "continent": "Afrika",
-  "pop": 23025776
+  "pop": 23025776,
+  "coord": [
+   12.27,
+   -2.07
+  ]
  },
  {
   "code": "bi",
+  "num": "108",
   "name": "Burundi",
   "capital": "Gitega",
   "continent": "Afrika",
-  "pop": 13689450
+  "pop": 13689450,
+  "coord": [
+   -3.67,
+   29.82
+  ]
  },
  {
   "code": "cl",
+  "num": "152",
   "name": "Chile",
   "capital": "Santiago de Chile",
   "continent": "Südamerika",
-  "pop": 19458000
+  "pop": 19458000,
+  "coord": [
+   -33,
+   -71
+  ]
  },
  {
   "code": "cn",
+  "num": "156",
   "name": "China",
   "capital": "Peking",
   "continent": "Asien",
-  "pop": 1404890000
+  "pop": 1404890000,
+  "coord": [
+   35.84,
+   103.45
+  ]
  },
  {
   "code": "cr",
+  "num": "188",
   "name": "Costa Rica",
   "capital": "San José",
   "continent": "Nordamerika",
-  "pop": 5265575
+  "pop": 5265575,
+  "coord": [
+   10,
+   -84
+  ]
  },
  {
   "code": "cd",
+  "num": "180",
   "name": "Demokratische Republik Kongo",
   "capital": "Kinshasa",
   "continent": "Afrika",
-  "pop": 105789731
+  "pop": 105789731,
+  "coord": [
+   -2.88,
+   23.66
+  ]
  },
  {
   "code": "de",
+  "num": "276",
   "name": "Deutschland",
   "capital": "Berlin",
   "continent": "Europa",
-  "pop": 83467117
+  "pop": 83467117,
+  "coord": [
+   51,
+   10
+  ]
  },
  {
   "code": "dm",
+  "num": "212",
   "name": "Dominica",
   "capital": "Roseau",
   "continent": "Nordamerika",
-  "pop": 74656
+  "pop": 74656,
+  "coord": [
+   15.42,
+   -61.33
+  ]
  },
  {
   "code": "do",
+  "num": "214",
   "name": "Dominikanische Republik",
   "capital": "Santo Domingo",
   "continent": "Nordamerika",
-  "pop": 10760028
+  "pop": 10760028,
+  "coord": [
+   18.8,
+   -70.2
+  ]
  },
  {
   "code": "dj",
+  "num": "262",
   "name": "Dschibuti",
   "capital": "Dschibuti",
   "continent": "Afrika",
-  "pop": 1152944
+  "pop": 1152944,
+  "coord": [
+   11.8,
+   42.43
+  ]
  },
  {
   "code": "ec",
+  "num": "218",
   "name": "Ecuador",
   "capital": "Quito",
   "continent": "Südamerika",
-  "pop": 16938986
+  "pop": 16938986,
+  "coord": [
+   -1,
+   -78
+  ]
  },
  {
   "code": "sv",
+  "num": "222",
   "name": "El Salvador",
   "capital": "San Salvador",
   "continent": "Nordamerika",
-  "pop": 6029976
+  "pop": 6029976,
+  "coord": [
+   13.67,
+   -88.87
+  ]
  },
  {
   "code": "ci",
+  "num": "384",
   "name": "Elfenbeinküste",
   "capital": "Yamoussoukro",
   "continent": "Afrika",
-  "pop": 31165654
+  "pop": 31165654,
+  "coord": [
+   8,
+   -6
+  ]
  },
  {
   "code": "er",
+  "num": "232",
   "name": "Eritrea",
   "capital": "Asmara",
   "continent": "Afrika",
-  "pop": 3497000
+  "pop": 3497000,
+  "coord": [
+   15.48,
+   38.25
+  ]
  },
  {
   "code": "ee",
+  "num": "233",
   "name": "Estland",
   "capital": "Tallinn",
   "continent": "Europa",
-  "pop": 1369995
+  "pop": 1369995,
+  "coord": [
+   59,
+   26
+  ]
  },
  {
   "code": "sz",
+  "num": "748",
   "name": "Eswatini",
   "capital": "Mbabane",
   "continent": "Afrika",
-  "pop": 1230506
+  "pop": 1230506,
+  "coord": [
+   -26.48,
+   31.43
+  ]
  },
  {
   "code": "fj",
+  "num": "242",
   "name": "Fidschi",
   "capital": "Suva",
   "continent": "Ozeanien",
-  "pop": 926276
+  "pop": 926276,
+  "coord": [
+   -18,
+   178
+  ]
  },
  {
   "code": "fi",
+  "num": "246",
   "name": "Finnland",
   "capital": "Helsinki",
   "continent": "Europa",
-  "pop": 5652881
+  "pop": 5652881,
+  "coord": [
+   65,
+   27
+  ]
  },
  {
   "code": "fm",
+  "num": "583",
   "name": "Föderierte Staaten von Mikronesien",
   "capital": "Palikir",
   "continent": "Ozeanien",
-  "pop": 75817
+  "pop": 75817,
+  "coord": [
+   6.92,
+   158.18
+  ]
  },
  {
   "code": "fr",
+  "num": "250",
   "name": "Frankreich",
   "capital": "Paris",
   "continent": "Europa",
-  "pop": 68605616
+  "pop": 68605616,
+  "coord": [
+   47,
+   2
+  ]
  },
  {
   "code": "ga",
+  "num": "266",
   "name": "Gabun",
   "capital": "Libreville",
   "continent": "Afrika",
-  "pop": 2025137
+  "pop": 2025137,
+  "coord": [
+   -0.68,
+   11.5
+  ]
  },
  {
   "code": "gm",
+  "num": "270",
   "name": "Gambia",
   "capital": "Banjul",
   "continent": "Afrika",
-  "pop": 2639916
+  "pop": 2639916,
+  "coord": [
+   13.5,
+   -15.5
+  ]
  },
  {
   "code": "ge",
+  "num": "268",
   "name": "Georgien",
   "capital": "Tiflis",
   "continent": null,
-  "pop": 3929581
+  "pop": 3929581,
+  "coord": [
+   42,
+   44
+  ]
  },
  {
   "code": "gh",
+  "num": "288",
   "name": "Ghana",
   "capital": "Accra",
   "continent": "Afrika",
-  "pop": 32833031
+  "pop": 32833031,
+  "coord": [
+   7.95,
+   -1.02
+  ]
  },
  {
   "code": "gd",
+  "num": "308",
   "name": "Grenada",
   "capital": "St. George’s",
   "continent": "Nordamerika",
-  "pop": 114299
+  "pop": 114299,
+  "coord": [
+   12.1,
+   -61.7
+  ]
  },
  {
   "code": "gr",
+  "num": "300",
   "name": "Griechenland",
   "capital": "Athen",
   "continent": "Europa",
-  "pop": 10482487
+  "pop": 10482487,
+  "coord": [
+   38.5,
+   23
+  ]
  },
  {
   "code": "gt",
+  "num": "320",
   "name": "Guatemala",
   "capital": "Guatemala-Stadt",
   "continent": "Nordamerika",
-  "pop": 17263239
+  "pop": 17263239,
+  "coord": [
+   15.5,
+   -90.25
+  ]
  },
  {
   "code": "gn",
+  "num": "324",
   "name": "Guinea",
   "capital": "Conakry",
   "continent": "Afrika",
-  "pop": 17521167
+  "pop": 17521167,
+  "coord": [
+   10,
+   -11
+  ]
  },
  {
   "code": "gw",
+  "num": "624",
   "name": "Guinea-Bissau",
   "capital": "Bissau",
   "continent": "Afrika",
-  "pop": 1861283
+  "pop": 1861283,
+  "coord": [
+   12,
+   -15
+  ]
  },
  {
   "code": "gy",
+  "num": "328",
   "name": "Guyana",
   "capital": "Georgetown",
   "continent": "Südamerika",
-  "pop": 878674
+  "pop": 878674,
+  "coord": [
+   5.73,
+   -59.32
+  ]
  },
  {
   "code": "ht",
+  "num": "332",
   "name": "Haiti",
   "capital": "Port-au-Prince",
   "continent": "Nordamerika",
-  "pop": 10981229
+  "pop": 10981229,
+  "coord": [
+   19,
+   -72.8
+  ]
  },
  {
   "code": "hn",
+  "num": "340",
   "name": "Honduras",
   "capital": "Tegucigalpa",
   "continent": "Nordamerika",
-  "pop": 8303771
+  "pop": 8303771,
+  "coord": [
+   14.63,
+   -86.82
+  ]
  },
  {
   "code": "in",
+  "num": "356",
   "name": "Indien",
   "capital": "Neu-Delhi",
   "continent": "Asien",
-  "pop": 1326093247
+  "pop": 1326093247,
+  "coord": [
+   22.8,
+   83
+  ]
  },
  {
   "code": "id",
+  "num": "360",
   "name": "Indonesien",
   "capital": "Jakarta",
   "continent": "Asien",
-  "pop": 275439000
+  "pop": 275439000,
+  "coord": [
+   -2,
+   118
+  ]
  },
  {
   "code": "iq",
+  "num": "368",
   "name": "Irak",
   "capital": "Bagdad",
   "continent": "Asien",
-  "pop": 38274618
+  "pop": 38274618,
+  "coord": [
+   33,
+   43
+  ]
  },
  {
   "code": "ir",
+  "num": "364",
   "name": "Iran",
   "capital": "Teheran",
   "continent": "Asien",
-  "pop": 92417700
+  "pop": 92417700,
+  "coord": [
+   32,
+   53
+  ]
  },
  {
   "code": "ie",
+  "num": "372",
   "name": "Irland",
   "capital": "Dublin",
   "continent": "Europa",
-  "pop": 5149139
+  "pop": 5149139,
+  "coord": [
+   53,
+   -8
+  ]
  },
  {
   "code": "is",
+  "num": "352",
   "name": "Island",
   "capital": "Reykjavík",
   "continent": "Europa",
-  "pop": 364260
+  "pop": 364260,
+  "coord": [
+   65,
+   -19
+  ]
  },
  {
   "code": "il",
+  "num": "376",
   "name": "Israel",
   "capital": null,
   "continent": "Asien",
-  "pop": 9840000
+  "pop": 9840000,
+  "coord": [
+   31,
+   35
+  ]
  },
  {
   "code": "it",
+  "num": "380",
   "name": "Italien",
   "capital": "Rom",
   "continent": "Europa",
-  "pop": 58850717
+  "pop": 58850717,
+  "coord": [
+   42.5,
+   12.5
+  ]
  },
  {
   "code": "jm",
+  "num": "388",
   "name": "Jamaika",
   "capital": "Kingston",
   "continent": "Nordamerika",
-  "pop": 2697983
+  "pop": 2697983,
+  "coord": [
+   18.18,
+   -77.4
+  ]
  },
  {
   "code": "jp",
+  "num": "392",
   "name": "Japan",
   "capital": "Tokio",
   "continent": "Asien",
-  "pop": 123802000
+  "pop": 123802000,
+  "coord": [
+   35,
+   136
+  ]
  },
  {
   "code": "ye",
+  "num": "887",
   "name": "Jemen",
   "capital": "Sanaa",
   "continent": "Asien",
-  "pop": 28250420
+  "pop": 28250420,
+  "coord": [
+   15.5,
+   48
+  ]
  },
  {
   "code": "jo",
+  "num": "400",
   "name": "Jordanien",
   "capital": "Amman",
   "continent": "Asien",
-  "pop": 10428241
+  "pop": 10428241,
+  "coord": [
+   31.2,
+   36.5
+  ]
  },
  {
   "code": "kh",
+  "num": "116",
   "name": "Kambodscha",
   "capital": "Phnom Penh",
   "continent": "Asien",
-  "pop": 17423880
+  "pop": 17423880,
+  "coord": [
+   12.5,
+   105
+  ]
  },
  {
   "code": "cm",
+  "num": "120",
   "name": "Kamerun",
   "capital": "Yaoundé",
   "continent": "Afrika",
-  "pop": 28372687
+  "pop": 28372687,
+  "coord": [
+   5.13,
+   12.65
+  ]
  },
  {
   "code": "ca",
+  "num": "124",
   "name": "Kanada",
   "capital": "Ottawa",
   "continent": "Nordamerika",
-  "pop": 36991981
+  "pop": 36991981,
+  "coord": [
+   56,
+   -109
+  ]
  },
  {
   "code": "cv",
+  "num": "132",
   "name": "Kap Verde",
   "capital": "Praia",
   "continent": "Afrika",
-  "pop": 555988
+  "pop": 555988,
+  "coord": [
+   15.3,
+   -23.7
+  ]
  },
  {
   "code": "kz",
+  "num": "398",
   "name": "Kasachstan",
   "capital": "Astana",
   "continent": null,
-  "pop": 20139914
+  "pop": 20139914,
+  "coord": [
+   48,
+   68
+  ]
  },
  {
   "code": "qa",
+  "num": "634",
   "name": "Katar",
   "capital": "Doha",
   "continent": "Asien",
-  "pop": 2639211
+  "pop": 2639211,
+  "coord": [
+   25.27,
+   51.21
+  ]
  },
  {
   "code": "ke",
+  "num": "404",
   "name": "Kenia",
   "capital": "Nairobi",
   "continent": "Afrika",
-  "pop": 48468138
+  "pop": 48468138,
+  "coord": [
+   0.1,
+   38
+  ]
  },
  {
   "code": "kg",
+  "num": "417",
   "name": "Kirgisistan",
   "capital": "Bischkek",
   "continent": "Asien",
-  "pop": 7281800
+  "pop": 7281800,
+  "coord": [
+   41,
+   75
+  ]
  },
  {
   "code": "ki",
+  "num": "296",
   "name": "Kiribati",
   "capital": "Tarawa",
   "continent": "Ozeanien",
-  "pop": 134518
+  "pop": 134518,
+  "coord": [
+   1.47,
+   173.03
+  ]
  },
  {
   "code": "co",
+  "num": "170",
   "name": "Kolumbien",
   "capital": "Bogotá",
   "continent": "Südamerika",
-  "pop": 52321152
+  "pop": 52321152,
+  "coord": [
+   4,
+   -73.25
+  ]
  },
  {
   "code": "km",
+  "num": "174",
   "name": "Komoren",
   "capital": "Moroni",
   "continent": "Afrika",
-  "pop": 902348
+  "pop": 902348,
+  "coord": [
+   -12.3,
+   43.7
+  ]
  },
  {
   "code": "xk",
+  "num": null,
   "name": "Kosovo",
   "capital": "Pristina",
   "continent": "Europa",
-  "pop": 1586659
+  "pop": 1586659,
+  "coord": [
+   42.55,
+   20.83
+  ]
  },
  {
   "code": "hr",
+  "num": "191",
   "name": "Kroatien",
   "capital": "Zagreb",
   "continent": "Europa",
-  "pop": 3871833
+  "pop": 3871833,
+  "coord": [
+   45.25,
+   15.47
+  ]
  },
  {
   "code": "cu",
+  "num": "192",
   "name": "Kuba",
   "capital": "Havanna",
   "continent": "Nordamerika",
-  "pop": 10985974
+  "pop": 10985974,
+  "coord": [
+   22,
+   -79.5
+  ]
  },
  {
   "code": "kw",
+  "num": "414",
   "name": "Kuwait",
   "capital": "Kuweit-Stadt",
   "continent": "Asien",
-  "pop": 4464000
+  "pop": 4464000,
+  "coord": [
+   29.17,
+   47.6
+  ]
  },
  {
   "code": "la",
+  "num": "418",
   "name": "Laos",
   "capital": "Vientiane",
   "continent": "Asien",
-  "pop": 6858160
+  "pop": 6858160,
+  "coord": [
+   18.2,
+   104.1
+  ]
  },
  {
   "code": "ls",
+  "num": "426",
   "name": "Lesotho",
   "capital": "Maseru",
   "continent": "Afrika",
-  "pop": 2007201
+  "pop": 2007201,
+  "coord": [
+   -29.55,
+   28.25
+  ]
  },
  {
   "code": "lv",
+  "num": "428",
   "name": "Lettland",
   "capital": "Riga",
   "continent": "Europa",
-  "pop": 1845096
+  "pop": 1845096,
+  "coord": [
+   57,
+   25
+  ]
  },
  {
   "code": "lb",
+  "num": "422",
   "name": "Libanon",
   "capital": "Beirut",
   "continent": "Asien",
-  "pop": 6100075
+  "pop": 6100075,
+  "coord": [
+   33.83,
+   35.77
+  ]
  },
  {
   "code": "lr",
+  "num": "430",
   "name": "Liberia",
   "capital": "Monrovia",
   "continent": "Afrika",
-  "pop": 5214030
+  "pop": 5214030,
+  "coord": [
+   6.53,
+   -9.75
+  ]
  },
  {
   "code": "ly",
+  "num": "434",
   "name": "Libyen",
   "capital": "Tripolis",
   "continent": "Afrika",
-  "pop": 7381023
+  "pop": 7381023,
+  "coord": [
+   27,
+   17
+  ]
  },
  {
   "code": "li",
+  "num": "438",
   "name": "Liechtenstein",
   "capital": "Vaduz",
   "continent": "Europa",
-  "pop": 37922
+  "pop": 37922,
+  "coord": [
+   47.15,
+   9.55
+  ]
  },
  {
   "code": "lt",
+  "num": "440",
   "name": "Litauen",
   "capital": "Vilnius",
   "continent": "Europa",
-  "pop": 2860002
+  "pop": 2860002,
+  "coord": [
+   55.2,
+   24
+  ]
  },
  {
   "code": "lu",
+  "num": "442",
   "name": "Luxemburg",
   "capital": "Luxemburg",
   "continent": "Europa",
-  "pop": 690959
+  "pop": 690959,
+  "coord": [
+   49.77,
+   6.13
+  ]
  },
  {
   "code": "mg",
+  "num": "450",
   "name": "Madagaskar",
   "capital": "Antananarivo",
   "continent": "Afrika",
-  "pop": 31964956
+  "pop": 31964956,
+  "coord": [
+   -20,
+   47
+  ]
  },
  {
   "code": "mw",
+  "num": "454",
   "name": "Malawi",
   "capital": "Lilongwe",
   "continent": "Afrika",
-  "pop": 17563749
+  "pop": 17563749,
+  "coord": [
+   -13,
+   34
+  ]
  },
  {
   "code": "my",
+  "num": "458",
   "name": "Malaysia",
   "capital": "Kuala Lumpur",
   "continent": "Asien",
-  "pop": 34231700
+  "pop": 34231700,
+  "coord": [
+   3.78,
+   102.31
+  ]
  },
  {
   "code": "mv",
+  "num": "462",
   "name": "Malediven",
   "capital": "Malé",
   "continent": "Asien",
-  "pop": 436330
+  "pop": 436330,
+  "coord": [
+   4.18,
+   73.51
+  ]
  },
  {
   "code": "ml",
+  "num": "466",
   "name": "Mali",
   "capital": "Bamako",
   "continent": "Afrika",
-  "pop": 22395489
+  "pop": 22395489,
+  "coord": [
+   17,
+   -4
+  ]
  },
  {
   "code": "mt",
+  "num": "470",
   "name": "Malta",
   "capital": "Valletta",
   "continent": "Europa",
-  "pop": 553214
+  "pop": 553214,
+  "coord": [
+   35.9,
+   14.4
+  ]
  },
  {
   "code": "ma",
+  "num": "504",
   "name": "Marokko",
   "capital": "Rabat",
   "continent": "Afrika",
-  "pop": 36828330
+  "pop": 36828330,
+  "coord": [
+   32,
+   -6
+  ]
  },
  {
   "code": "mh",
+  "num": "584",
   "name": "Marshallinseln",
   "capital": "Majuro",
   "continent": "Ozeanien",
-  "pop": 53127
+  "pop": 53127,
+  "coord": [
+   9.82,
+   169.29
+  ]
  },
  {
   "code": "mr",
+  "num": "478",
   "name": "Mauretanien",
   "capital": "Nouakchott",
   "continent": "Afrika",
-  "pop": 4736139
+  "pop": 4736139,
+  "coord": [
+   21,
+   -11
+  ]
  },
  {
   "code": "mu",
+  "num": "480",
   "name": "Mauritius",
   "capital": "Port Louis",
   "continent": "Afrika",
-  "pop": 1264613
+  "pop": 1264613,
+  "coord": [
+   -20.2,
+   57.5
+  ]
  },
  {
   "code": "mx",
+  "num": "484",
   "name": "Mexiko",
   "capital": "Mexiko-Stadt",
   "continent": "Nordamerika",
-  "pop": 132274416
+  "pop": 132274416,
+  "coord": [
+   23,
+   -102
+  ]
  },
  {
   "code": "md",
+  "num": "498",
   "name": "Moldau",
   "capital": "Kischinau",
   "continent": "Europa",
-  "pop": 2409207
+  "pop": 2409207,
+  "coord": [
+   47.25,
+   28.52
+  ]
  },
  {
   "code": "mc",
+  "num": "492",
   "name": "Monaco",
   "capital": "Monaco",
   "continent": "Europa",
-  "pop": 38857
+  "pop": 38857,
+  "coord": [
+   43.73,
+   7.42
+  ]
  },
  {
   "code": "mn",
+  "num": "496",
   "name": "Mongolei",
   "capital": "Ulaanbaatar",
   "continent": "Asien",
-  "pop": 3409939
+  "pop": 3409939,
+  "coord": [
+   46,
+   105
+  ]
  },
  {
   "code": "me",
+  "num": "499",
   "name": "Montenegro",
   "capital": "Podgorica",
   "continent": "Europa",
-  "pop": 617213
+  "pop": 617213,
+  "coord": [
+   42.77,
+   19.22
+  ]
  },
  {
   "code": "mz",
+  "num": "508",
   "name": "Mosambik",
   "capital": "Maputo",
   "continent": "Afrika",
-  "pop": 29668834
+  "pop": 29668834,
+  "coord": [
+   -19,
+   35
+  ]
  },
  {
   "code": "mm",
+  "num": "104",
   "name": "Myanmar",
   "capital": "Naypyidaw",
   "continent": "Asien",
-  "pop": 53370609
+  "pop": 53370609,
+  "coord": [
+   22,
+   96
+  ]
  },
  {
   "code": "na",
+  "num": "516",
   "name": "Namibia",
   "capital": "Windhoek",
   "continent": "Afrika",
-  "pop": 2533794
+  "pop": 2533794,
+  "coord": [
+   -23,
+   17
+  ]
  },
  {
   "code": "nr",
+  "num": "520",
   "name": "Nauru",
   "capital": "Yaren",
   "continent": "Ozeanien",
-  "pop": 13650
+  "pop": 13650,
+  "coord": [
+   -0.53,
+   166.94
+  ]
  },
  {
   "code": "np",
+  "num": "524",
   "name": "Nepal",
   "capital": "Kathmandu",
   "continent": "Asien",
-  "pop": 29164578
+  "pop": 29164578,
+  "coord": [
+   28,
+   84
+  ]
  },
  {
   "code": "nz",
+  "num": "554",
   "name": "Neuseeland",
   "capital": "Wellington",
   "continent": "Ozeanien",
-  "pop": 5307800
+  "pop": 5307800,
+  "coord": [
+   -41.2,
+   174
+  ]
  },
  {
   "code": "ni",
+  "num": "558",
   "name": "Nicaragua",
   "capital": "Managua",
   "continent": "Nordamerika",
-  "pop": 5142098
+  "pop": 5142098,
+  "coord": [
+   13,
+   -85
+  ]
  },
  {
   "code": "nl",
+  "num": "528",
   "name": "Niederlande",
   "capital": "Amsterdam",
   "continent": "Europa",
-  "pop": 17100715
+  "pop": 17100715,
+  "coord": [
+   52.37,
+   4.88
+  ]
  },
  {
   "code": "ne",
+  "num": "562",
   "name": "Niger",
   "capital": "Niamey",
   "continent": "Afrika",
-  "pop": 21477348
+  "pop": 21477348,
+  "coord": [
+   17,
+   10
+  ]
  },
  {
   "code": "ng",
+  "num": "566",
   "name": "Nigeria",
   "capital": "Abuja",
   "continent": "Afrika",
-  "pop": 211400708
+  "pop": 211400708,
+  "coord": [
+   9,
+   8
+  ]
  },
  {
   "code": "kp",
+  "num": "408",
   "name": "Nordkorea",
   "capital": "Pjöngjang",
   "continent": "Asien",
-  "pop": 26418204
+  "pop": 26418204,
+  "coord": [
+   40,
+   127
+  ]
  },
  {
   "code": "mk",
+  "num": "807",
   "name": "Nordmazedonien",
   "capital": "Skopje",
   "continent": "Europa",
-  "pop": 1836713
+  "pop": 1836713,
+  "coord": [
+   41.65,
+   21.72
+  ]
  },
  {
   "code": "no",
+  "num": "578",
   "name": "Norwegen",
   "capital": "Oslo",
   "continent": "Europa",
-  "pop": 5627400
+  "pop": 5627400,
+  "coord": [
+   59.93,
+   10.68
+  ]
  },
  {
   "code": "om",
+  "num": "512",
   "name": "Oman",
   "capital": "Maskat",
   "continent": "Asien",
-  "pop": 4829480
+  "pop": 4829480,
+  "coord": [
+   21,
+   57
+  ]
  },
  {
   "code": "at",
+  "num": "040",
   "name": "Österreich",
   "capital": "Wien",
   "continent": "Europa",
-  "pop": 8979894
+  "pop": 8979894,
+  "coord": [
+   48,
+   14
+  ]
  },
  {
   "code": "tl",
+  "num": "626",
   "name": "Osttimor",
   "capital": "Dili",
   "continent": "Asien",
-  "pop": 1400638
+  "pop": 1400638,
+  "coord": [
+   -8.97,
+   125.75
+  ]
  },
  {
   "code": "pk",
+  "num": "586",
   "name": "Pakistan",
   "capital": "Islamabad",
   "continent": "Asien",
-  "pop": 223773700
+  "pop": 223773700,
+  "coord": [
+   30,
+   71
+  ]
  },
  {
   "code": "ps",
+  "num": "275",
   "name": "Palästina",
   "capital": null,
   "continent": "Asien",
-  "pop": 5227193
+  "pop": 5227193,
+  "coord": [
+   32,
+   35.25
+  ]
  },
  {
   "code": "pw",
+  "num": "585",
   "name": "Palau",
   "capital": "Ngerulmud",
   "continent": "Ozeanien",
-  "pop": 21729
+  "pop": 21729,
+  "coord": [
+   7.47,
+   134.55
+  ]
  },
  {
   "code": "pa",
+  "num": "591",
   "name": "Panama",
   "capital": "Panama-Stadt",
   "continent": "Nordamerika",
-  "pop": 4570133
+  "pop": 4570133,
+  "coord": [
+   8.62,
+   -80.37
+  ]
  },
  {
   "code": "pg",
+  "num": "598",
   "name": "Papua-Neuguinea",
   "capital": "Port Moresby",
   "continent": "Ozeanien",
-  "pop": 8935000
+  "pop": 8935000,
+  "coord": [
+   -6.3,
+   147
+  ]
  },
  {
   "code": "py",
+  "num": "600",
   "name": "Paraguay",
   "capital": "Asunción",
   "continent": "Südamerika",
-  "pop": 6811297
+  "pop": 6811297,
+  "coord": [
+   -23.5,
+   -58
+  ]
  },
  {
   "code": "pe",
+  "num": "604",
   "name": "Peru",
   "capital": "Lima",
   "continent": "Südamerika",
-  "pop": 34157732
+  "pop": 34157732,
+  "coord": [
+   -9.4,
+   -76
+  ]
  },
  {
   "code": "ph",
+  "num": "608",
   "name": "Philippinen",
   "capital": "Manila",
   "continent": "Asien",
-  "pop": 112729484
+  "pop": 112729484,
+  "coord": [
+   12,
+   123
+  ]
  },
  {
   "code": "pl",
+  "num": "616",
   "name": "Polen",
   "capital": "Warschau",
   "continent": "Europa",
-  "pop": 37563071
+  "pop": 37563071,
+  "coord": [
+   52,
+   19
+  ]
  },
  {
   "code": "pt",
+  "num": "620",
   "name": "Portugal",
   "capital": "Lissabon",
   "continent": "Europa",
-  "pop": 10347892
+  "pop": 10347892,
+  "coord": [
+   38.7,
+   -9.18
+  ]
  },
  {
   "code": "cg",
+  "num": "178",
   "name": "Republik Kongo",
   "capital": "Brazzaville",
   "continent": "Afrika",
-  "pop": 6142180
+  "pop": 6142180,
+  "coord": [
+   -0.75,
+   15.38
+  ]
  },
  {
   "code": "rw",
+  "num": "646",
   "name": "Ruanda",
   "capital": "Kigali",
   "continent": "Afrika",
-  "pop": 14569341
+  "pop": 14569341,
+  "coord": [
+   -2,
+   30
+  ]
  },
  {
   "code": "ro",
+  "num": "642",
   "name": "Rumänien",
   "capital": "Bukarest",
   "continent": "Europa",
-  "pop": 19053815
+  "pop": 19053815,
+  "coord": [
+   46,
+   25
+  ]
  },
  {
   "code": "ru",
+  "num": "643",
   "name": "Russland",
   "capital": "Moskau",
   "continent": null,
-  "pop": 146119928
+  "pop": 146119928,
+  "coord": [
+   66.42,
+   94.25
+  ]
  },
  {
   "code": "sb",
+  "num": "090",
   "name": "Salomonen",
   "capital": "Honiara",
   "continent": "Ozeanien",
-  "pop": 611343
+  "pop": 611343,
+  "coord": [
+   -9.47,
+   159.82
+  ]
  },
  {
   "code": "zm",
+  "num": "894",
   "name": "Sambia",
   "capital": "Lusaka",
   "continent": "Afrika",
-  "pop": 19610769
+  "pop": 19610769,
+  "coord": [
+   -14,
+   28
+  ]
  },
  {
   "code": "ws",
+  "num": "882",
   "name": "Samoa",
   "capital": "Apia",
   "continent": "Ozeanien",
-  "pop": 200010
+  "pop": 200010,
+  "coord": [
+   -13.74,
+   -172.22
+  ]
  },
  {
   "code": "sm",
+  "num": "674",
   "name": "San Marino",
   "capital": "San Marino",
   "continent": "Europa",
-  "pop": 34167
+  "pop": 34167,
+  "coord": [
+   43.93,
+   12.47
+  ]
  },
  {
   "code": "st",
+  "num": "678",
   "name": "São Tomé und Príncipe",
   "capital": "São Tomé",
   "continent": "Afrika",
-  "pop": 204327
+  "pop": 204327,
+  "coord": [
+   0.32,
+   6.6
+  ]
  },
  {
   "code": "sa",
+  "num": "682",
   "name": "Saudi-Arabien",
   "capital": "Riad",
   "continent": "Asien",
-  "pop": 33000000
+  "pop": 33000000,
+  "coord": [
+   23.72,
+   44.12
+  ]
  },
  {
   "code": "se",
+  "num": "752",
   "name": "Schweden",
   "capital": "Stockholm",
   "continent": "Europa",
-  "pop": 10609460
+  "pop": 10609460,
+  "coord": [
+   61,
+   15
+  ]
  },
  {
   "code": "ch",
+  "num": "756",
   "name": "Schweiz",
   "capital": "Bern",
   "continent": "Europa",
-  "pop": 9104063
+  "pop": 9104063,
+  "coord": [
+   46.8,
+   8.23
+  ]
  },
  {
   "code": "sn",
+  "num": "686",
   "name": "Senegal",
   "capital": "Dakar",
   "continent": "Afrika",
-  "pop": 16876720
+  "pop": 16876720,
+  "coord": [
+   14.37,
+   -14.28
+  ]
  },
  {
   "code": "rs",
+  "num": "688",
   "name": "Serbien",
   "capital": "Belgrad",
   "continent": "Europa",
-  "pop": 6605168
+  "pop": 6605168,
+  "coord": [
+   43.95,
+   20.93
+  ]
  },
  {
   "code": "sc",
+  "num": "690",
   "name": "Seychellen",
   "capital": "Victoria",
   "continent": "Afrika",
-  "pop": 119773
+  "pop": 119773,
+  "coord": [
+   -7.1,
+   52.77
+  ]
  },
  {
   "code": "sl",
+  "num": "694",
   "name": "Sierra Leone",
   "capital": "Freetown",
   "continent": "Afrika",
-  "pop": 7557212
+  "pop": 7557212,
+  "coord": [
+   8.5,
+   -12.1
+  ]
  },
  {
   "code": "zw",
+  "num": "716",
   "name": "Simbabwe",
   "capital": "Harare",
   "continent": "Afrika",
-  "pop": 15178979
+  "pop": 15178979,
+  "coord": [
+   -19,
+   30
+  ]
  },
  {
   "code": "sg",
+  "num": "702",
   "name": "Singapur",
   "capital": "Singapur",
   "continent": "Asien",
-  "pop": 5866139
+  "pop": 5866139,
+  "coord": [
+   1.3,
+   103.8
+  ]
  },
  {
   "code": "sk",
+  "num": "703",
   "name": "Slowakei",
   "capital": "Bratislava",
   "continent": "Europa",
-  "pop": 5409407
+  "pop": 5409407,
+  "coord": [
+   48.7,
+   19.7
+  ]
  },
  {
   "code": "si",
+  "num": "705",
   "name": "Slowenien",
   "capital": "Ljubljana",
   "continent": "Europa",
-  "pop": 2066880
+  "pop": 2066880,
+  "coord": [
+   46,
+   15
+  ]
  },
  {
   "code": "so",
+  "num": "706",
   "name": "Somalia",
   "capital": "Mogadischu",
   "continent": "Afrika",
-  "pop": 11031386
+  "pop": 11031386,
+  "coord": [
+   6,
+   47
+  ]
  },
  {
   "code": "es",
+  "num": "724",
   "name": "Spanien",
   "capital": "Madrid",
   "continent": "Europa",
-  "pop": 48592909
+  "pop": 48592909,
+  "coord": [
+   40.2,
+   -3.5
+  ]
  },
  {
   "code": "lk",
+  "num": "144",
   "name": "Sri Lanka",
   "capital": null,
   "continent": "Asien",
-  "pop": 21444000
+  "pop": 21444000,
+  "coord": [
+   7,
+   81
+  ]
  },
  {
   "code": "kn",
+  "num": "659",
   "name": "St. Kitts und Nevis",
   "capital": "Basseterre",
   "continent": "Nordamerika",
-  "pop": 46922
+  "pop": 46922,
+  "coord": [
+   17.27,
+   -62.67
+  ]
  },
  {
   "code": "lc",
+  "num": "662",
   "name": "St. Lucia",
   "capital": "Castries",
   "continent": "Nordamerika",
-  "pop": 167591
+  "pop": 167591,
+  "coord": [
+   13.88,
+   -60.97
+  ]
  },
  {
   "code": "vc",
+  "num": "670",
   "name": "St. Vincent und die Grenadinen",
   "capital": "Kingstown",
   "continent": "Nordamerika",
-  "pop": 109296
+  "pop": 109296,
+  "coord": [
+   13.25,
+   -61.2
+  ]
  },
  {
   "code": "za",
+  "num": "710",
   "name": "Südafrika",
   "capital": "Pretoria",
   "continent": "Afrika",
-  "pop": 62027503
+  "pop": 62027503,
+  "coord": [
+   -29,
+   24
+  ]
  },
  {
   "code": "sd",
+  "num": "729",
   "name": "Sudan",
   "capital": "Chartum",
   "continent": "Afrika",
-  "pop": 40533330
+  "pop": 40533330,
+  "coord": [
+   15,
+   32
+  ]
  },
  {
   "code": "kr",
+  "num": "410",
   "name": "Südkorea",
   "capital": "Seoul",
   "continent": "Asien",
-  "pop": 51466201
+  "pop": 51466201,
+  "coord": [
+   36,
+   128
+  ]
  },
  {
   "code": "ss",
+  "num": "728",
   "name": "Südsudan",
   "capital": "Juba",
   "continent": "Afrika",
-  "pop": 12575714
+  "pop": 12575714,
+  "coord": [
+   7,
+   30
+  ]
  },
  {
   "code": "sr",
+  "num": "740",
   "name": "Suriname",
   "capital": "Paramaribo",
   "continent": "Südamerika",
-  "pop": 563402
+  "pop": 563402,
+  "coord": [
+   4,
+   -56
+  ]
  },
  {
   "code": "sy",
+  "num": "760",
   "name": "Syrien",
   "capital": "Damaskus",
   "continent": "Asien",
-  "pop": 23865423
+  "pop": 23865423,
+  "coord": [
+   35.22,
+   38.58
+  ]
  },
  {
   "code": "tj",
+  "num": "762",
   "name": "Tadschikistan",
   "capital": "Duschanbe",
   "continent": "Asien",
-  "pop": 9504000
+  "pop": 9504000,
+  "coord": [
+   38.58,
+   71.37
+  ]
  },
  {
   "code": "tw",
+  "num": "158",
   "name": "Taiwan",
   "capital": "Taipeh",
   "continent": "Asien",
-  "pop": 23262544
+  "pop": 23262544,
+  "coord": [
+   24,
+   121
+  ]
  },
  {
   "code": "tz",
+  "num": "834",
   "name": "Tansania",
   "capital": "Dodoma",
   "continent": "Afrika",
-  "pop": 57310019
+  "pop": 57310019,
+  "coord": [
+   -6.31,
+   34.85
+  ]
  },
  {
   "code": "th",
+  "num": "764",
   "name": "Thailand",
   "capital": "Bangkok",
   "continent": "Asien",
-  "pop": 66188503
+  "pop": 66188503,
+  "coord": [
+   14,
+   101
+  ]
  },
  {
   "code": "tg",
+  "num": "768",
   "name": "Togo",
   "capital": "Lomé",
   "continent": "Afrika",
-  "pop": 7797694
+  "pop": 7797694,
+  "coord": [
+   8.25,
+   1.18
+  ]
  },
  {
   "code": "to",
+  "num": "776",
   "name": "Tonga",
   "capital": "Nukuʻalofa",
   "continent": "Ozeanien",
-  "pop": 108020
+  "pop": 108020,
+  "coord": [
+   -20.59,
+   -174.81
+  ]
  },
  {
   "code": "tt",
+  "num": "780",
   "name": "Trinidad und Tobago",
   "capital": "Port of Spain",
   "continent": "Nordamerika",
-  "pop": 1369125
+  "pop": 1369125,
+  "coord": [
+   10.67,
+   -61.52
+  ]
  },
  {
   "code": "td",
+  "num": "148",
   "name": "Tschad",
   "capital": "N’Djamena",
   "continent": "Afrika",
-  "pop": 19319064
+  "pop": 19319064,
+  "coord": [
+   15.47,
+   19.4
+  ]
  },
  {
   "code": "cz",
+  "num": "203",
   "name": "Tschechien",
   "capital": "Prag",
   "continent": "Europa",
-  "pop": 10909500
+  "pop": 10909500,
+  "coord": [
+   50,
+   15
+  ]
  },
  {
   "code": "tn",
+  "num": "788",
   "name": "Tunesien",
   "capital": "Tunis",
   "continent": "Afrika",
-  "pop": 11565204
+  "pop": 11565204,
+  "coord": [
+   34,
+   10
+  ]
  },
  {
   "code": "tr",
+  "num": "792",
   "name": "Türkei",
   "capital": "Ankara",
   "continent": null,
-  "pop": 85372377
+  "pop": 85372377,
+  "coord": [
+   39,
+   36
+  ]
  },
  {
   "code": "tm",
+  "num": "795",
   "name": "Turkmenistan",
   "capital": "Aşgabat",
   "continent": "Asien",
-  "pop": 6117933
+  "pop": 6117933,
+  "coord": [
+   39,
+   60
+  ]
  },
  {
   "code": "tv",
+  "num": "798",
   "name": "Tuvalu",
   "capital": "Funafuti",
   "continent": "Ozeanien",
-  "pop": 10643
+  "pop": 10643,
+  "coord": [
+   -7.47,
+   178.01
+  ]
  },
  {
   "code": "ug",
+  "num": "800",
   "name": "Uganda",
   "capital": "Kampala",
   "continent": "Afrika",
-  "pop": 47123531
+  "pop": 47123531,
+  "coord": [
+   1.28,
+   32.39
+  ]
  },
  {
   "code": "ua",
+  "num": "804",
   "name": "Ukraine",
   "capital": "Kiew",
   "continent": "Europa",
-  "pop": 41167335
+  "pop": 41167335,
+  "coord": [
+   49,
+   32
+  ]
  },
  {
   "code": "hu",
+  "num": "348",
   "name": "Ungarn",
   "capital": "Budapest",
   "continent": "Europa",
-  "pop": 9603634
+  "pop": 9603634,
+  "coord": [
+   47,
+   19
+  ]
  },
  {
   "code": "uy",
+  "num": "858",
   "name": "Uruguay",
   "capital": "Montevideo",
   "continent": "Südamerika",
-  "pop": 3444263
+  "pop": 3444263,
+  "coord": [
+   -33,
+   -56
+  ]
  },
  {
   "code": "us",
+  "num": "840",
   "name": "USA",
   "capital": "Washington, D.C.",
   "continent": "Nordamerika",
-  "pop": 340110988
+  "pop": 340110988,
+  "coord": [
+   39.83,
+   -98.58
+  ]
  },
  {
   "code": "uz",
+  "num": "860",
   "name": "Usbekistan",
   "capital": "Taschkent",
   "continent": "Asien",
-  "pop": 34915100
+  "pop": 34915100,
+  "coord": [
+   41,
+   66
+  ]
  },
  {
   "code": "vu",
+  "num": "548",
   "name": "Vanuatu",
   "capital": "Port Vila",
   "continent": "Ozeanien",
-  "pop": 300019
+  "pop": 300019,
+  "coord": [
+   -16.63,
+   168.02
+  ]
  },
  {
   "code": "va",
+  "num": "336",
   "name": "Vatikan",
   "capital": "Vatikanstadt",
   "continent": "Europa",
-  "pop": 949
+  "pop": 949,
+  "coord": [
+   41.9,
+   12.45
+  ]
  },
  {
   "code": "ve",
+  "num": "862",
   "name": "Venezuela",
   "capital": "Caracas",
   "continent": "Südamerika",
-  "pop": 31250306
+  "pop": 31250306,
+  "coord": [
+   8,
+   -67
+  ]
  },
  {
   "code": "ae",
+  "num": "784",
   "name": "Vereinigte Arabische Emirate",
   "capital": "Abu Dhabi",
   "continent": "Asien",
-  "pop": 9890400
+  "pop": 9890400,
+  "coord": [
+   24.4,
+   54.3
+  ]
  },
  {
   "code": "gb",
+  "num": "826",
   "name": "Vereinigtes Königreich",
   "capital": "London",
   "continent": "Europa",
-  "pop": 67326569
+  "pop": 67326569,
+  "coord": [
+   54.6,
+   -2
+  ]
  },
  {
   "code": "vn",
+  "num": "704",
   "name": "Vietnam",
   "capital": "Hanoi",
   "continent": "Asien",
-  "pop": 96208984
+  "pop": 96208984,
+  "coord": [
+   16,
+   108
+  ]
  },
  {
   "code": "cf",
+  "num": "140",
   "name": "Zentralafrikanische Republik",
   "capital": "Bangui",
   "continent": "Afrika",
-  "pop": 5152421
+  "pop": 5152421,
+  "coord": [
+   6.7,
+   20.9
+  ]
  },
  {
   "code": "cy",
+  "num": "196",
   "name": "Zypern",
   "capital": "Nikosia",
   "continent": null,
-  "pop": 1344976
+  "pop": 1344976,
+  "coord": [
+   35,
+   33
+  ]
  }
 ]

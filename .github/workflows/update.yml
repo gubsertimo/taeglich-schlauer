@@ -33,7 +33,7 @@ jobs:
       - name: Website-Dateien zusammenstellen
         run: |
           mkdir _site
-          cp -r index.html app.js cards.js sw.js manifest.json icon.svg icon-192.png icon-512.png data _site/
+          cp -r index.html app.js map.js cards.js sw.js manifest.json icon.svg icon-192.png icon-512.png data _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

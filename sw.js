@@ -1,6 +1,6 @@
 // Service Worker: lädt immer zuerst frisch aus dem Netz, offline aus dem Speicher.
-const CACHE = "schlauer-v2";
-const SHELL = ["./", "index.html", "app.js", "cards.js", "manifest.json", "icon.svg", "data/countries.json"];
+const CACHE = "schlauer-v3";
+const SHELL = ["./", "index.html", "app.js", "map.js", "cards.js", "manifest.json", "icon.svg", "data/countries.json"];
 
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener("activate", e => {

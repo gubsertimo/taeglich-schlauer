@@ -70,6 +70,23 @@
   .answers button.right { background:#22c55e33; border-color:#22c55e; }
   .answers button.wrong { background:#ef444433; border-color:#ef4444; }
   .answers button:disabled { cursor:default; }
+  .idk { align-self:flex-start; margin-top:12px; background:none; border:1px dashed #ffffff40; color:var(--muted);
+    padding:10px 16px; border-radius:99px; font-size:14px; cursor:pointer; }
+  .idk:disabled { display:none; }
+  .links { display:flex; gap:10px; flex-wrap:wrap; }
+  button.link { border:none; cursor:pointer; font-family:inherit; }
+  button.link[hidden] { display:none; }
+  #map-overlay { position:absolute; inset:0; z-index:40; background:#0b0b10; display:flex; flex-direction:column; }
+  #map-overlay[hidden] { display:none; }
+  .map-head { display:flex; align-items:center; gap:12px; padding:calc(10px + env(safe-area-inset-top)) 12px 10px; }
+  .map-head b { flex:1; font-size:17px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .map-head button { background:#ffffff1a; border:none; color:#fff; width:40px; height:40px; border-radius:50%; font-size:17px; cursor:pointer; }
+  #map { flex:1; background:#0f2236; }
+  #map .leaflet-control-attribution { background:#0b0b10aa; color:#9a9aab; font-size:9px; }
+  #map-info { padding:14px 18px calc(18px + env(safe-area-inset-bottom)); font-size:15px; line-height:1.6; min-height:90px; }
+  #map-info hr { border:none; border-top:1px solid #ffffff22; margin:8px 0; }
+  .map-label { background:#0b0b10dd; color:#fff; border:none; font-weight:700; font-size:13px; box-shadow:none; }
+  .map-label::before { display:none; }
   .feedback { margin-top:16px; font-size:15px; line-height:1.4; min-height:40px; }
 
   .center { text-align:center; align-items:center; padding:90px 28px 100px; }
@@ -127,7 +144,17 @@
     <button data-tab="saved"><span>🔖</span>Gemerkt</button>
   </nav>
 </div>
+<div id="map-overlay" hidden>
+  <div class="map-head">
+    <button id="map-close">✕</button>
+    <b id="map-title">Weltkarte</b>
+    <button id="map-zoomout" title="Ganze Welt">🌍</button>
+  </div>
+  <div id="map"></div>
+  <div id="map-info"></div>
+</div>
 <script src="cards.js"></script>
 <script src="app.js"></script>
+<script src="map.js"></script>
 </body>
 </html>

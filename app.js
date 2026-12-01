@@ -71,24 +71,24 @@ function countryQuiz() {
     const x = pick(withCap), others = sameCont(x, withCap).filter(y => y.capital !== x.capital);
     if (type === "cap") {
       const o = three(x.capital, [...new Set(others.map(y => y.capital))]);
-      return reg({ ...base, key: "l:" + Math.random(), q: `Was ist die Hauptstadt von ${x.name}?`, ...o,
+      return reg({ ...base, countries: [x.code], key: "l:" + Math.random(), q: `Was ist die Hauptstadt von ${x.name}?`, ...o,
         tip: `Die Hauptstadt von ${x.name} ist ${x.capital}.${x.continent ? ` ${x.name} liegt in ${x.continent}.` : ""}` });
     }
     const o = three(x.name, others.map(y => y.name));
-    return reg({ ...base, key: "l:" + Math.random(), q: `${x.capital} ist die Hauptstadt von …`, ...o,
+    return reg({ ...base, countries: [x.code], key: "l:" + Math.random(), q: `${x.capital} ist die Hauptstadt von …`, ...o,
       tip: `${x.capital} ist die Hauptstadt von ${x.name}.` });
   }
   if (type === "cont") {
     const x = pick(withCont);
     const conts = ["Europa", "Asien", "Afrika", "Nordamerika", "Südamerika", "Ozeanien"];
     const o = three(x.continent, conts.filter(k => k !== x.continent));
-    return reg({ ...base, key: "l:" + Math.random(), q: `Auf welchem Kontinent liegt ${x.name}?`, ...o,
+    return reg({ ...base, countries: [x.code], key: "l:" + Math.random(), q: `Auf welchem Kontinent liegt ${x.name}?`, ...o,
       tip: `${x.name} liegt in ${x.continent}${x.capital ? `, Hauptstadt: ${x.capital}` : ""}.` });
   }
   if (type === "flag") {
     const x = pick(C);
     const o = three(x.name, sameCont(x, C).map(y => y.name));
-    return reg({ ...base, key: "l:" + Math.random(), q: "Zu welchem Land gehört diese Flagge?", ...o,
+    return reg({ ...base, countries: [x.code], key: "l:" + Math.random(), q: "Zu welchem Land gehört diese Flagge?", ...o,
       img: `https://flagcdn.com/w320/${x.code}.png`, tip: `Das ist die Flagge von ${x.name}${x.capital ? ` (Hauptstadt ${x.capital})` : ""}.` });
   }
   // pop: Welches Land hat mehr Einwohner? (nur bei deutlichem Unterschied)
@@ -96,7 +96,7 @@ function countryQuiz() {
   let x, y; do { x = pick(big); y = pick(big); } while (x === y || Math.max(x.pop, y.pop) / Math.min(x.pop, y.pop) < 2);
   const win = x.pop > y.pop ? x : y;
   const opts = shuffle([x.name, y.name]);
-  return reg({ ...base, key: "l:" + Math.random(), q: "Welches Land hat mehr Einwohner?", a: opts, c: opts.indexOf(win.name),
+  return reg({ ...base, countries: [x.code, y.code], key: "l:" + Math.random(), q: "Welches Land hat mehr Einwohner?", a: opts, c: opts.indexOf(win.name),
     tip: `${x.name}: ca. ${mio(x.pop)} Einwohner · ${y.name}: ca. ${mio(y.pop)}.` });
 }
 
@@ -116,7 +116,7 @@ async function wikiItem(tries = 0) {
     let text = d.extract;
     if (text.length > 650) { text = text.slice(0, 650); text = text.slice(0, text.lastIndexOf(". ") + 1) || text + "…"; }
     return reg({ key: "w:" + d.title, kind: "wiki", cat: "wiki", title: d.title, desc: d.description || "", text,
-      img: d.thumbnail?.source || null, url: d.content_urls?.mobile?.page || d.content_urls?.desktop?.page });
+      img: d.thumbnail?.source || null, coord: d.coordinates ? [d.coordinates.lat, d.coordinates.lon] : null, url: d.content_urls?.mobile?.page || d.content_urls?.desktop?.page });
   } catch { return null; }
 }
 
@@ -169,7 +169,8 @@ function itemHTML(it, hint) {
     ${it.img ? `<img class="pic" src="${esc(it.img)}" alt="" loading="lazy">` : ""}
     <h2>${esc(it.title)}</h2>${it.desc ? `<div class="sub">${esc(it.desc)}</div>` : ""}
     <p>${esc(it.text)}</p>
-    <a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">Mehr lesen ↗</a>
+    <div class="links"><a class="link" href="${esc(it.url)}" target="_blank" rel="noopener">Mehr lesen ↗</a>
+    ${it.coord ? '<button class="link mapbtn">🗺️ Karte</button>' : ""}</div>
     <div class="src">Quelle: Wikipedia (CC BY-SA)</div>${actionsHTML(it)}${hintHTML}</section>`;
 
   if (it.kind === "news") return open + `
@@ -186,7 +187,9 @@ function itemHTML(it, hint) {
     ${it.img ? `<img class="flag" src="${esc(it.img)}" alt="Flagge">` : ""}
     <h2>${esc(it.q)}</h2>
     <div class="answers">${order.map(o => `<button data-i="${o.i}">${esc(o.t)}</button>`).join("")}</div>
-    <div class="feedback"></div></section>`;
+    <button class="idk">🤷 Weiß ich nicht</button>
+    <div class="feedback"></div>
+    ${it.countries ? '<button class="link mapbtn" hidden>🗺️ Wo liegt das?</button>' : ""}</section>`;
   }
   return "";
 }
@@ -284,6 +287,7 @@ function renderExplore() {
   $("#page-explore").innerHTML = `<h3>Endlos lernen</h3><div class="grid">
       ${tile("wiki", EXTRA.wiki, "Tausende Wikipedia-Artikel")}
       ${tile("laender", EXTRA.laender, "Hauptstädte, Flaggen, Kontinente")}
+      ${tile("weltkarte", { name: "Weltkarte", emoji: "🗺️", color: "#10b981" }, "Tippe auf ein Land und sieh, was es ist")}
     </div><h3>Themen</h3><div class="grid">${
     Object.entries(CATEGORIES).map(([k, v]) => tile(k, v, `${counts[k]?.[0] || 0} von ${counts[k]?.[1] || 0} gelernt`, counts[k] ? counts[k][0] / counts[k][1] * 100 : 0)).join("")}</div>
     <p class="note">Du hast schon ${Object.keys(S.seen).length + S.wikiSeen.length} Karten gelernt und ${S.answered} Quizfragen beantwortet.</p>`;
@@ -352,13 +356,22 @@ feed.addEventListener("click", e => {
   const it = ITEMS[slide.dataset.key]; if (!it) return;
 
   const ans = e.target.closest(".answers button");
-  if (ans && !ans.disabled) {
-    const ok = +ans.dataset.i === it.c;
+  const idk = e.target.closest(".idk");
+  if ((ans && !ans.disabled) || (idk && !idk.disabled)) {
+    const ok = ans ? +ans.dataset.i === it.c : false;
     slide.querySelectorAll(".answers button").forEach(b => { b.disabled = true; if (+b.dataset.i === it.c) b.classList.add("right"); });
-    if (!ok) ans.classList.add("wrong");
+    slide.querySelector(".idk").disabled = true;
+    if (ans && !ok) ans.classList.add("wrong");
     S.answered++; if (ok) S.right++; save();
-    slide.querySelector(".feedback").innerHTML = (ok ? "✅ <b>Richtig!</b> " : "❌ <b>Nicht ganz.</b> ") + esc(it.tip);
-    if (ok && navigator.vibrate) navigator.vibrate(30);
+    slide.querySelector(".feedback").innerHTML =
+      (ok ? "✅ <b>Richtig!</b> " : ans ? "❌ <b>Nicht ganz.</b> " : "🤷 <b>Kein Problem, jetzt weißt du es!</b> ") + esc(it.tip);
+    const mb = slide.querySelector(".mapbtn"); if (mb) mb.hidden = false;
+    if (ok) { try { navigator.vibrate?.(30); } catch {} }
+    return;
+  }
+  if (e.target.closest(".mapbtn")) {
+    if (it.countries) showMap({ title: it.countries.map(c => countryByCode(c)?.name).filter(Boolean).join(" & "), countries: it.countries });
+    else showMap({ title: it.title, coord: it.coord });
     return;
   }
   const sb = e.target.closest(".save");
@@ -395,7 +408,11 @@ function setTab(tab, cat) {
   if (cat) renderCategory(cat);
 }
 document.querySelector("nav").addEventListener("click", e => { const b = e.target.closest("button"); if (b) setTab(b.dataset.tab); });
-$("#page-explore").addEventListener("click", e => { const b = e.target.closest(".cat"); if (b) setTab("explore", b.dataset.cat); });
+$("#page-explore").addEventListener("click", e => {
+  const b = e.target.closest(".cat"); if (!b) return;
+  if (b.dataset.cat === "weltkarte") showMap({ world: true, title: "Weltkarte" });
+  else setTab("explore", b.dataset.cat);
+});
 $("#back").addEventListener("click", () => setTab("explore"));
 
 addEventListener("keydown", e => {
