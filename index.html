@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Schlauer">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Täglich schlauer</title>
+<style>
+  :root { --bg:#0b0b10; --text:#f4f4f7; --muted:#9a9aab; }
+  * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+  html,body { height:100%; background:#000; color:var(--text);
+    font-family:-apple-system,"Segoe UI",Roboto,system-ui,sans-serif; overflow:hidden; }
+  #app { position:relative; height:100%; max-width:480px; margin:0 auto; background:var(--bg); overflow:hidden; }
+
+  header { position:absolute; top:0; left:0; right:0; z-index:10; display:flex; align-items:center;
+    justify-content:space-between; padding:calc(14px + env(safe-area-inset-top)) 18px 14px;
+    background:linear-gradient(#0b0b10ee,#0b0b1000); pointer-events:none; }
+  header * { pointer-events:auto; }
+  .logo { font-weight:800; font-size:17px; letter-spacing:-.3px; }
+  .streak { font-weight:700; background:#ffffff14; padding:6px 12px; border-radius:99px; font-size:14px; }
+  .progress { position:absolute; top:calc(52px + env(safe-area-inset-top)); left:18px; right:18px; display:flex; gap:4px; z-index:10; }
+  .progress span { flex:1; height:3px; border-radius:2px; background:#ffffff22; transition:background .3s; }
+  .progress span.on { background:#fff; }
+
+  .feed { height:100%; overflow-y:scroll; scroll-snap-type:y mandatory; scrollbar-width:none; }
+  .feed::-webkit-scrollbar { display:none; }
+  .slide { height:100%; scroll-snap-align:start; scroll-snap-stop:always; position:relative;
+    display:flex; flex-direction:column; justify-content:center;
+    padding:calc(84px + env(safe-area-inset-top)) 70px 96px 22px; overflow:hidden; }
+  .slide > * { position:relative; }
+  .slide .glow { position:absolute; inset:0; opacity:.22; pointer-events:none;
+    background:radial-gradient(circle at 30% 20%, var(--c), transparent 60%); }
+  .bgimg { position:absolute !important; inset:0; background-size:cover; background-position:center; opacity:.28;
+    -webkit-mask-image:linear-gradient(#000 0%, transparent 75%); mask-image:linear-gradient(#000 0%, transparent 75%); }
+  .chip { align-self:flex-start; font-size:13px; font-weight:700; padding:5px 11px; border-radius:99px;
+    background:color-mix(in srgb, var(--c) 25%, transparent); color:var(--c); margin-bottom:16px; }
+  .big-emoji { font-size:64px; margin-bottom:12px; }
+  .pic { width:100%; max-height:30vh; object-fit:cover; border-radius:16px; margin-bottom:16px; background:#ffffff0d; }
+  .flag { width:70%; max-width:260px; border-radius:8px; margin:6px 0 18px; box-shadow:0 6px 24px #0008; }
+  .slide h2 { font-size:26px; line-height:1.15; margin-bottom:12px; letter-spacing:-.4px; }
+  .sub { color:var(--c); font-size:14px; font-weight:600; margin:-6px 0 10px; }
+  .slide p { font-size:17px; line-height:1.5; color:#dcdce4; }
+  .tip { margin-top:18px; padding:12px 14px; border-radius:14px; background:#ffffff0d;
+    border-left:3px solid var(--c); font-size:15px; line-height:1.4; }
+  .link { align-self:flex-start; margin-top:18px; padding:10px 16px; border-radius:99px; color:#fff; text-decoration:none;
+    font-weight:600; font-size:14px; background:color-mix(in srgb, var(--c) 40%, transparent); }
+  .src { margin-top:10px; font-size:11px; color:var(--muted); }
+  .hint { position:absolute !important; bottom:82px; left:0; right:0; text-align:center; color:var(--muted); font-size:13px;
+    animation:bob 1.6s ease-in-out infinite; }
+  @keyframes bob { 50% { transform:translateY(-5px); } }
+  .sentinel { height:60px; display:flex; align-items:center; justify-content:center; color:var(--muted); }
+  .sentinel::after { content:"Lädt neues Wissen …"; font-size:13px; }
+
+  .actions { position:absolute !important; right:12px; bottom:120px; display:flex; flex-direction:column; gap:18px; z-index:2; }
+  .actions button { background:#ffffff14; border:none; color:#fff; width:48px; height:48px; border-radius:50%;
+    font-size:22px; cursor:pointer; transition:transform .15s; }
+  .actions button:active { transform:scale(.85); }
+  .actions button.on { background:color-mix(in srgb, var(--c) 45%, transparent); }
+
+  .quiz-label { font-size:13px; font-weight:800; letter-spacing:1px; color:var(--c); margin-bottom:10px; }
+  .answers { display:flex; flex-direction:column; gap:10px; margin-top:18px; }
+  .answers button { text-align:left; font-size:16px; padding:15px 16px; border-radius:14px; border:1px solid #ffffff22;
+    background:#ffffff0a; color:var(--text); cursor:pointer; transition:all .2s; }
+  .answers button.right { background:#22c55e33; border-color:#22c55e; }
+  .answers button.wrong { background:#ef444433; border-color:#ef4444; }
+  .answers button:disabled { cursor:default; }
+  .feedback { margin-top:16px; font-size:15px; line-height:1.4; min-height:40px; }
+
+  .center { text-align:center; align-items:center; padding:90px 28px 100px; }
+  .center .chip { align-self:center; }
+  .stat-row { display:flex; gap:10px; margin:22px 0; justify-content:center; }
+  .stat { background:#ffffff0d; padding:14px 14px; border-radius:16px; min-width:88px; }
+  .stat b { display:block; font-size:24px; }
+  .stat small { color:var(--muted); font-size:12px; }
+
+  nav { position:absolute; bottom:0; left:0; right:0; z-index:10; display:flex; justify-content:space-around;
+    padding:8px 0 calc(8px + env(safe-area-inset-bottom)); background:#0b0b10f2; border-top:1px solid #ffffff12; }
+  nav button { background:none; border:none; color:var(--muted); font-size:12px; display:flex; flex-direction:column;
+    align-items:center; gap:3px; cursor:pointer; padding:4px 10px; }
+  nav button span { font-size:21px; }
+  nav button.active { color:#fff; }
+
+  .page { position:absolute; inset:0; overflow-y:auto; padding:calc(64px + env(safe-area-inset-top)) 18px 100px; display:none; }
+  .page.show { display:block; }
+  .page h3 { font-size:20px; margin:14px 0 12px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .cat { border:none; border-radius:18px; padding:18px 14px; text-align:left; color:#fff; cursor:pointer;
+    background:color-mix(in srgb, var(--c) 22%, #15151d); }
+  .cat span { font-size:30px; display:block; margin-bottom:8px; }
+  .cat b { font-size:16px; display:block; }
+  .cat small { color:#ffffffaa; font-size:12px; }
+  .bar { height:5px; background:#ffffff22; border-radius:3px; margin-top:8px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--c); }
+  .note { color:var(--muted); font-size:13px; margin-top:20px; line-height:1.5; }
+  .empty { color:var(--muted); text-align:center; margin-top:40vh; line-height:1.5; padding:0 20px; }
+  .back { position:absolute; top:calc(12px + env(safe-area-inset-top)); left:12px; z-index:11; background:#ffffff1a; border:none; color:#fff;
+    padding:8px 14px; border-radius:99px; font-size:14px; cursor:pointer; display:none; }
+  .toast { position:absolute; top:80px; left:50%; transform:translateX(-50%); background:#fff; color:#000;
+    padding:9px 16px; border-radius:99px; font-size:14px; font-weight:600; z-index:20; opacity:0;
+    transition:opacity .25s; pointer-events:none; white-space:nowrap; }
+  .toast.show { opacity:1; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="logo">Täglich schlauer</div>
+    <div class="streak" id="streak">🔥 0</div>
+  </header>
+  <div class="progress" id="progress"></div>
+  <button class="back" id="back">← Zurück</button>
+
+  <div class="feed" id="feed"></div>
+  <div class="page" id="page-explore"></div>
+
+  <div class="toast" id="toast"></div>
+  <nav>
+    <button data-tab="today" class="active"><span>🏠</span>Heute</button>
+    <button data-tab="news"><span>📰</span>News</button>
+    <button data-tab="explore"><span>🧭</span>Entdecken</button>
+    <button data-tab="saved"><span>🔖</span>Gemerkt</button>
+  </nav>
+</div>
+<script src="cards.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
