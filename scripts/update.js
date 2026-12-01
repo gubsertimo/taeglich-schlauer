@@ -2,7 +2,7 @@
 // Läuft automatisch auf GitHub (siehe .github/workflows/update.yml), lokal: node scripts/update.js
 const fs = require("fs"), path = require("path");
 const DATA = path.join(__dirname, "..", "data");
-const UA = { "User-Agent": "TaeglichSchlauer/1.0" };
+const UA = { "User-Agent": "TaeglichSchlauer/1.0 (https://github.com/gubsertimo/taeglich-schlauer)" };
 
 const FEEDS = [
   { source: "20 Minuten", url: "https://partner-feeds.20min.ch/rss/20minuten" },
